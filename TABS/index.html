@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clark Zablan — Web Developer Portfolio &amp; Resume</title>
+
+  <!-- Inline SVG favicon (no extra file needed) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1120'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-size='28' font-weight='700' fill='%2338bdf8'%3ECZ%3C/text%3E%3C/svg%3E"
+  />
+  <!-- Optional PNG favicon if you have assets/favicon.png:
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  -->
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a href="#top" class="logo">&lt;CZ /&gt;</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Web Stack</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#resume-preview">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Web Developer</p>
+          <h1>Hi, I'm Clark Zablan.</h1>
+          <p class="summary">
+            I design and build clean, responsive, and user-focused websites and web applications using modern web fundamentals, structured code, and database-backed workflows—turning complex ideas and real-world requirements into fast, accessible, and reliable digital experiences across desktop and mobile devices.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Web Projects</a>
+            <a href="assets/resume.pdf" download="Clark-Zablan-Resume.pdf" class="btn btn-secondary">Download Resume (PDF)</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <!-- Make sure your photo is inside TABS/assets/ and matches this exact filename/extension -->
+          <img
+            src="/ASSETS/CLARK ZABLAN.jpg"
+            alt="Portrait of Clark Zablan, Web Developer"
+            width="220"
+            height="220"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I am a web developer passionate about crafting intuitive front-end interfaces backed by organized, maintainable code and practical data management. Whether building responsive layouts from scratch with semantic HTML and CSS or wiring up interactive forms and relational databases, I focus on clarity, usability, and clean architecture.
+      </p>
+    </section>
+
+    <!-- WEB STACK -->
+    <section id="skills" class="section">
+      <h2>Web Development Stack</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Front-End</h3>
+          <ul class="tag-list">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Flexbox &amp; Grid</li>
+            <li>Responsive Design</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Back-End &amp; Databases</h3>
+          <ul class="tag-list">
+            <li>PHP</li>
+            <li>SQL / MySQL</li>
+            <li>Form Validation</li>
+            <li>CRUD Operations</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Workflow &amp; Tools</h3>
+          <ul class="tag-list">
+            <li>VS Code</li>
+            <li>XAMPP</li>
+            <li>Git &amp; GitHub</li>
+            <li>Chrome DevTools</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED WEB PROJECTS -->
+    <section id="projects" class="section">
+      <h2>Featured Web Projects</h2>
+      <div class="project-grid">
+        <article class="card">
+          <img
+            src="assets/project-1.png"
+            alt="Screenshot of Web Project 1"
+            class="card-img"
+            loading="lazy"
+          />
+          <div class="card-body">
+            <div>
+              <div class="card-header">
+                <h3>[Web Project 1 Title]</h3>
+                <span class="year">2026</span>
+              </div>
+              <p class="tech-stack">HTML • CSS • JavaScript • PHP • MySQL</p>
+              <p class="description">
+                <strong>Problem &amp; Solution:</strong> [Describe what problem this web app solves, the main pages/features you built, and how data flows through it.]
+              </p>
+            </div>
+            <div class="card-links">
+              <a href="[GitHub Repo URL]" target="_blank" rel="noopener">GitHub Repo</a>
+              <a href="[Live Demo URL]" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="assets/project-2.png"
+            alt="Screenshot of Web Project 2"
+            class="card-img"
+            loading="lazy"
+          />
+          <div class="card-body">
+            <div>
+              <div class="card-header">
+                <h3>[Web Project 2 Title]</h3>
+                <span class="year">2026</span>
+              </div>
+              <p class="tech-stack">HTML5 • CSS3 • Flexbox &amp; Grid • JavaScript</p>
+              <p class="description">
+                <strong>Problem &amp; Solution:</strong> [Describe the responsive UI layout, visual hierarchy, and interactive user features you implemented.]
+              </p>
+            </div>
+            <div class="card-links">
+              <a href="[GitHub Repo URL]" target="_blank" rel="noopener">GitHub Repo</a>
+              <a href="[Live Demo URL]" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            src="assets/project-3.png"
+            alt="Screenshot of Web Project 3"
+            class="card-img"
+            loading="lazy"
+          />
+          <div class="card-body">
+            <div>
+              <div class="card-header">
+                <h3>[Web Project 3 Title]</h3>
+                <span class="year">2025</span>
+              </div>
+              <p class="tech-stack">HTML • CSS • JavaScript</p>
+              <p class="description">
+                <strong>Problem &amp; Solution:</strong> [Explain the goal of this web project, key components built, and what you learned or improved.]
+              </p>
+            </div>
+            <div class="card-links">
+              <a href="[GitHub Repo URL]" target="_blank" rel="noopener">GitHub Repo</a>
+              <a href="[Live Demo URL]" target="_blank" rel="noopener">Live Demo</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDUCATION & MILESTONES -->
+    <section id="education" class="section">
+      <h2>Education &amp; Milestones</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>Bachelor of Science in Information Technology</h3>
+            <span class="year">2026 – Present</span>
+          </div>
+          <p class="institution">National University (NU) Las Piñas</p>
+          <p class="details">Relevant coursework: Computer Hardware, Programming Fundamentals, Web &amp; Database Systems</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <h3>TVL — Information and Communications Technology</h3>
+            <span class="year">2026</span>
+          </div>
+          <p class="institution">STI College Bacoor</p>
+          <p class="details">Completed core programming and web development coursework alongside capstone research proposals.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMBEDDED RESUME / DOCUMENTATION VIEWER -->
+    <section id="resume-preview" class="section">
+      <h2>Resume &amp; Documentation</h2>
+      <div class="doc-actions">
+        <a href="assets/resume.pdf" target="_blank" rel="noopener" class="btn btn-secondary">
+          Open PDF in New Tab
+        </a>
+        <a href="assets/resume.pdf" download="Clark-Zablan-Resume.pdf" class="btn btn-primary">
+          Download Resume
+        </a>
+      </div>
+
+      <div class="doc-frame-wrap">
+        <iframe
+          src="assets/resume.pdf#toolbar=0&amp;navpanes=0"
+          title="Resume PDF Preview"
+          class="doc-frame"
+          loading="lazy"
+        ></iframe>
+      </div>
+      <p class="doc-fallback">
+        Can't see the preview on your browser? <a href="assets/resume.pdf" target="_blank" rel="noopener">Open the PDF directly</a>.
+      </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p>Available for web development roles, freelance website builds, and collaborative projects.</p>
+      <ul class="contact-list">
+        <li><strong>Email:</strong> <a href="mailto:[your.email@example.com]">[your.email@example.com]</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/[yourusername]" target="_blank" rel="noopener">github.com/[yourusername]</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/[yourusername]" target="_blank" rel="noopener">linkedin.com/in/[yourusername]</a></li>
+        <li><strong>Location:</strong> Bacoor, Cavite, Philippines</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Clark Zablan — Web Developer</p>
+  </footer>
+</body>
+</html>
